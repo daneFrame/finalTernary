@@ -1,0 +1,40 @@
+#include <stdio.h>
+#include <stdbool.h>
+
+int main() {
+    int score;
+    char* Passed;
+    char* Failed;
+    scanf("%d", &score);
+    // Don't change above this line
+
+    if (score < 0 || score > 100)
+    {
+        printf("Invalid score\n");
+    }else{
+    score = score /10;
+    switch (score){
+        case (10):
+        printf("A\n");
+        break;
+        case (9):
+        printf("A\n");
+        break;
+        case (8):
+        printf("B\n");
+        break;
+        case (7):
+        printf("C\n");
+        break;
+        case (6):
+        printf("D\n");
+        break;
+        default:
+        printf("F\n");
+        break;
+    }
+    char* didPass = (score > 5) ? "Passed":"Failed";
+    printf("Status: %s\n", didPass);
+    }
+    return 0;
+}
